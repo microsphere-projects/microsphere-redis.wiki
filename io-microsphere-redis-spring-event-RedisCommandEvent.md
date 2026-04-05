@@ -102,19 +102,24 @@ import io.microsphere.redis.spring.event.RedisCommandEvent;
 
 | Method | Description |
 |--------|-------------|
-| `getInterfaceName` | Creates a `RedisCommandEvent` from the given `RedisMethodContext`. |
+| `getMethod` | Creates a `RedisCommandEvent` from the given `RedisMethodContext`. |
+| `getInterfaceName` |  |
 | `getMethodName` | Returns the simple name of the intercepted Redis command method. |
 | `getParameterTypes` | Returns the parameter types of the intercepted method, lazily cached from the `Method` reflection data. |
 | `getParameterCount` | Returns the number of parameters of the intercepted Redis command method, lazily cached. |
-| `setSerializationVersion` | Returns the actual arguments passed to the intercepted Redis command. |
+| `getArgs` | Returns the actual arguments passed to the intercepted Redis command. |
+| `getArg` | Returns the argument at the specified zero-based position. |
+| `getApplicationName` |  |
+| `getSourceBeanName` | Source Bean name (non-serialized field, initialized by the consumer) |
+| `setSerializationVersion` | Sets the serialization version used when this event is serialized (e.g. for messaging). |
 | `getSerializationVersion` | Returns the serialization version of this event. |
 
 ### Method Details
 
-#### `getInterfaceName`
+#### `getMethod`
 
 ```java
-public String getInterfaceName()
+public Method getMethod()
 ```
 
 Creates a `RedisCommandEvent` from the given `RedisMethodContext`.
@@ -143,13 +148,37 @@ public int getParameterCount()
 
 Returns the number of parameters of the intercepted Redis command method, lazily cached.
 
+#### `getArgs`
+
+```java
+public Object[] getArgs()
+```
+
+Returns the actual arguments passed to the intercepted Redis command.
+
+#### `getArg`
+
+```java
+public Object getArg(int index)
+```
+
+Returns the argument at the specified zero-based position.
+
+#### `getSourceBeanName`
+
+```java
+public String getSourceBeanName()
+```
+
+Source Bean name (non-serialized field, initialized by the consumer)
+
 #### `setSerializationVersion`
 
 ```java
 public void setSerializationVersion(byte serializationVersion)
 ```
 
-Returns the actual arguments passed to the intercepted Redis command.
+Sets the serialization version used when this event is serialized (e.g. for messaging).
 
 ## See Also
 

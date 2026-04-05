@@ -87,7 +87,8 @@ import io.microsphere.redis.metadata.Parameter;
 |--------|-------------|
 | `getValue` | Creates a `Parameter` with the given value and metadata. |
 | `getMetadata` | Returns the `ParameterMetadata` associated with this parameter. |
-| `setRawValue` | Returns the serialized raw byte array representation of this parameter value, if available. |
+| `getRawValue` | Returns the serialized raw byte array representation of this parameter value, if available. |
+| `setRawValue` | Sets the serialized raw byte array representation of this parameter value. |
 | `getParameterIndex` | Returns the zero-based index position of this parameter in the method signature. |
 | `getParameterType` | Returns the fully-qualified type name of this parameter. |
 
@@ -109,13 +110,21 @@ public ParameterMetadata getMetadata()
 
 Returns the `ParameterMetadata` associated with this parameter.
 
+#### `getRawValue`
+
+```java
+public byte[] getRawValue()
+```
+
+Returns the serialized raw byte array representation of this parameter value, if available.
+
 #### `setRawValue`
 
 ```java
 public void setRawValue(@Nullable byte[] rawValue)
 ```
 
-Returns the serialized raw byte array representation of this parameter value, if available.
+Sets the serialized raw byte array representation of this parameter value.
 
 #### `getParameterIndex`
 
