@@ -1,0 +1,98 @@
+# EnableRedisInterceptor
+
+**Type:** `Annotation` | **Module:** `microsphere-redis-spring` | **Package:** `io.microsphere.redis.spring.annotation` | **Since:** `1.0.0`
+
+> **Source:** [`microsphere-redis-spring/src/main/java/io/microsphere/redis/spring/annotation/EnableRedisInterceptor.java`](https://github.com/microsphere-projects/microsphere-redis/blob/main/microsphere-redis-spring/src/main/java/io/microsphere/redis/spring/annotation/EnableRedisInterceptor.java)
+
+## Overview
+
+Meta-annotation that activates the Redis interceptor infrastructure, enabling transparent
+interception of all Redis commands executed through Spring Data Redis.  Transitively enables
+`EnableRedisContext` (and therefore `EnableRedisConfiguration`).
+
+
+
+Depending on the `#wrapRedisTemplates()` attribute the interceptor registers:
+
+  - a `io.microsphere.redis.spring.beans.RedisTemplateWrapperBeanPostProcessor` when specific
+      `RedisTemplate` bean names are provided, or
+  - a `io.microsphere.redis.spring.beans.RedisConnectionFactoryProxyBeanPostProcessor` to proxy
+      all `org.springframework.data.redis.connection.RedisConnectionFactory` beans when no
+      templates are named.
+
+
+### Example Usage
+<pre>{@code
+  // Intercept all RedisTemplate beans and publish RedisCommandEvents
+
+### Declaration
+
+```java
+public @interface EnableRedisInterceptor
+```
+
+**Author:** Mercy
+
+## Version Information
+
+- **Introduced in:** `1.0.0`
+- **Current Project Version:** `0.2.0-SNAPSHOT`
+
+## Version Compatibility
+
+This component is tested and compatible with the following Java versions:
+
+| Java Version | Status |
+|:---:|:---:|
+| Java 17 | ✅ Compatible |
+| Java 21 | ✅ Compatible |
+| Java 25 | ✅ Compatible |
+
+## Examples
+
+```java
+// Intercept all RedisTemplate beans and publish RedisCommandEvents
+  @Configuration
+  @EnableRedisInterceptor(wrapRedisTemplates = "*", exposeCommandEvent = true)
+  public class MyRedisConfig { }
+
+  // Intercept only a specific RedisTemplate bean
+  @Configuration
+  @EnableRedisInterceptor(wrapRedisTemplates = "myRedisTemplate")
+  public class MyRedisConfig { }
+
+  // Use a Spring property placeholder for the template bean names
+  @Configuration
+  @EnableRedisInterceptor(wrapRedisTemplates = "${microsphere.redis.wrapped-redis-templates}")
+  public class MyRedisConfig { }
+```
+
+## Usage
+
+### Maven Dependency
+
+Add the following dependency to your `pom.xml`:
+
+```xml
+<dependency>
+    <groupId>io.github.microsphere-projects</groupId>
+    <artifactId>microsphere-redis-spring</artifactId>
+    <version>${microsphere-redis.version}</version>
+</dependency>
+```
+
+> **Tip:** Use the BOM (`microsphere-redis-dependencies`) for consistent version management. See the [Getting Started](https://github.com/microsphere-projects/microsphere-redis#getting-started) guide.
+
+### Import
+
+```java
+import io.microsphere.redis.spring.annotation.EnableRedisInterceptor;
+```
+
+## See Also
+
+- `RedisInterceptorBeanDefinitionRegistrar`
+
+---
+
+*This documentation was auto-generated from the source code of [microsphere-redis](https://github.com/microsphere-projects/microsphere-redis).*
