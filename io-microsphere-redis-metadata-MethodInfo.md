@@ -42,7 +42,7 @@ public class MethodInfo
 ## Version Information
 
 - **Introduced in:** `1.0.0`
-- **Current Project Version:** `0.2.0-SNAPSHOT`
+- **Current Project Version:** `0.2.4-SNAPSHOT`
 
 ## Version Compatibility
 
