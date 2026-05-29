@@ -25,7 +25,7 @@ public class RedisConfigurationPropertyChangedEvent extends ApplicationContextEv
 ## Version Information
 
 - **Introduced in:** `1.0.0`
-- **Current Project Version:** `0.2.5-SNAPSHOT`
+- **Current Project Version:** `0.2.6-SNAPSHOT`
 
 ## Version Compatibility
 
