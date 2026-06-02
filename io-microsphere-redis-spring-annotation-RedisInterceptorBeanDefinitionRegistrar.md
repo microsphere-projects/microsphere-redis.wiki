@@ -33,7 +33,7 @@
 ### Declaration
 
 ```java
-class RedisInterceptorBeanDefinitionRegistrar implements ImportBeanDefinitionRegistrar, EnvironmentAware
+class RedisInterceptorBeanDefinitionRegistrar extends BeanCapableImportCandidate implements ImportBeanDefinitionRegistrar
 ```
 
 **Author:** Mercy
@@ -41,7 +41,7 @@ class RedisInterceptorBeanDefinitionRegistrar implements ImportBeanDefinitionReg
 ## Version Information
 
 - **Introduced in:** `1.0.0`
-- **Current Project Version:** `0.2.6-SNAPSHOT`
+- **Current Project Version:** `0.2.7-SNAPSHOT`
 
 ## Version Compatibility
 
@@ -97,14 +97,14 @@ import io.microsphere.redis.spring.annotation.RedisInterceptorBeanDefinitionRegi
 |--------|-------------|
 | `registerBeanDefinitions` |  |
 | `registerBeanDefinitions` | Registers the interceptor infrastructure beans based on resolved template bean names and the |
-| `setEnvironment` |  |
 
 ### Method Details
 
 #### `registerBeanDefinitions`
 
 ```java
-public void registerBeanDefinitions(Set<String> wrappedRedisTemplateBeanNames, boolean exposedCommandEvent, BeanDefinitionRegistry registry)
+public void registerBeanDefinitions(Set<String> wrappedRedisTemplateBeanNames, boolean exposedCommandEvent,
+                                        BeanSource[] sources, BeanDefinitionRegistry registry)
 ```
 
 Registers the interceptor infrastructure beans based on resolved template bean names and the
