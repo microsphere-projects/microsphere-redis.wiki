@@ -35,7 +35,7 @@ public class HoldingValueRedisSerializerWrapper<T> implements RedisSerializer<T>
 ## Version Information
 
 - **Introduced in:** `1.0.0`
-- **Current Project Version:** `0.2.7-SNAPSHOT`
+- **Current Project Version:** `0.2.9-SNAPSHOT`
 
 ## Version Compatibility
 

@@ -90,3 +90,14 @@
 - [StringRedisTemplateWrapper](io-microsphere-redis-spring-beans-StringRedisTemplateWrapper)
 - [WeightsSerializer](io-microsphere-redis-spring-serializer-WeightsSerializer)
 - [WrapperProcessors](io-microsphere-redis-spring-beans-WrapperProcessors)
+
+**redis-spring-boot**
+
+- [ConditionalOnRedisAvailable](io-microsphere-redis-spring-boot-autoconfigure-condition-ConditionalOnRedisAvailable)
+- [ConditionalOnRedisEnabled](io-microsphere-redis-spring-boot-autoconfigure-condition-ConditionalOnRedisEnabled)
+- [ConditionalOnRedisInterceptorEnabled](io-microsphere-redis-spring-boot-autoconfigure-condition-ConditionalOnRedisInterceptorEnabled)
+- [RedisAutoConfiguration](io-microsphere-redis-spring-boot-autoconfigure-RedisAutoConfiguration)
+
+**redis-spring-cloud**
+
+- [RedisCloudAutoConfiguration](io-microsphere-redis-spring-cloud-autoconfigure-RedisCloudAutoConfiguration)
