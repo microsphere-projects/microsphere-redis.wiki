@@ -51,21 +51,6 @@ This component is tested and compatible with the following Java versions:
   // microsphere.mybatis.enabled=true
 ```
 
-### Method Examples
-
-#### `redisFeatures`
-
-```java
-// When @ConditionalOnFeaturesEnabled is satisfied, the "myBatisFeatures" bean is
-  // automatically created and exposed to the Spring Cloud actuator feature endpoint.
-```
-
-```java
-// Accessed via the Spring Cloud actuator features endpoint at /actuator/features.
-  // Each present bean type is reported as a named feature:
-  //   "microsphere.mybatis.SqlSessionFactory" -> SqlSessionFactory.class
-```
-
 ## Usage
 
 ### Maven Dependency
@@ -94,29 +79,12 @@ import io.microsphere.redis.spring.cloud.autoconfigure.RedisCloudAutoConfigurati
 
 | Method | Description |
 |--------|-------------|
-| `redisFeatures` | Inner `Configuration` that registers the `HasFeatures` bean when |
-
-### Method Details
-
-#### `redisFeatures`
-
-```java
-public HasFeatures redisFeatures(ListableBeanFactory beanFactory)
-```
-
-Inner `Configuration` that registers the `HasFeatures` bean when
-Spring Cloud features reporting is enabled.
-
-### Example Usage
-<pre>`// When @ConditionalOnFeaturesEnabled is satisfied, the "myBatisFeatures" bean is
-  // automatically created and exposed to the Spring Cloud actuator feature endpoint.
-`</pre>
-/
+| `redisFeatures` |  |
 
 ## See Also
 
 - `Configuration`
-- `org.mybatis.spring.boot.autoconfigure.MybatisAutoConfiguration`
+- `org.springframework.boot.autoconfigure.data.redis.RedisAutoConfiguration`
 
 ---
 

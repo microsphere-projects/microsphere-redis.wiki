@@ -56,7 +56,6 @@
 - [InterceptingRedisConnectionInvocationHandler](io-microsphere-redis-spring-interceptor-InterceptingRedisConnectionInvocationHandler)
 - [LongSerializer](io-microsphere-redis-spring-serializer-LongSerializer)
 - [PointSerializer](io-microsphere-redis-spring-serializer-PointSerializer)
-- [PropagatingRedisConfigurationPropertyChangedEventApplicationListener](io-microsphere-redis-spring-event-PropagatingRedisConfigurationPropertyChangedEventApplicationListener)
 - [RangeModel](io-microsphere-redis-spring-serializer-RangeModel)
 - [RangeSerializer](io-microsphere-redis-spring-serializer-RangeSerializer)
 - [RedisCommandEvent](io-microsphere-redis-spring-event-RedisCommandEvent)
@@ -96,8 +95,13 @@
 - [ConditionalOnRedisAvailable](io-microsphere-redis-spring-boot-autoconfigure-condition-ConditionalOnRedisAvailable)
 - [ConditionalOnRedisEnabled](io-microsphere-redis-spring-boot-autoconfigure-condition-ConditionalOnRedisEnabled)
 - [ConditionalOnRedisInterceptorEnabled](io-microsphere-redis-spring-boot-autoconfigure-condition-ConditionalOnRedisInterceptorEnabled)
-- [RedisAutoConfiguration](io-microsphere-redis-spring-boot-autoconfigure-RedisAutoConfiguration)
 
 **redis-spring-cloud**
 
+- [PropagatingRedisConfigurationPropertyChangedEventApplicationListener](io-microsphere-redis-spring-cloud-event-PropagatingRedisConfigurationPropertyChangedEventApplicationListener)
 - [RedisCloudAutoConfiguration](io-microsphere-redis-spring-cloud-autoconfigure-RedisCloudAutoConfiguration)
+
+**redis-spring-test**
+
+- [AbstractRedisTest](io-microsphere-redis-spring-test-AbstractRedisTest)
+- [RedisConfig](io-microsphere-redis-spring-test-config-RedisConfig)

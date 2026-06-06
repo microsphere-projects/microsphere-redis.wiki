@@ -7,8 +7,7 @@
 ## Overview
 
 `ImportBeanDefinitionRegistrar` implementation that programmatically registers the
-`RedisConfiguration` bean and, when the Spring Cloud Environment is available,
-also registers the `PropagatingRedisConfigurationPropertyChangedEventApplicationListener`.
+`RedisConfiguration` bean.
 This registrar is triggered by the `EnableRedisConfiguration` annotation via
 its `Import` meta-annotation.
 
@@ -24,7 +23,7 @@ its `Import` meta-annotation.
 ### Declaration
 
 ```java
-class RedisConfigurationBeanDefinitionRegistrar implements ImportBeanDefinitionRegistrar, BeanClassLoaderAware
+class RedisConfigurationBeanDefinitionRegistrar implements ImportBeanDefinitionRegistrar
 ```
 
 **Author:** Mercy
@@ -84,19 +83,7 @@ import io.microsphere.redis.spring.annotation.RedisConfigurationBeanDefinitionRe
 | Method | Description |
 |--------|-------------|
 | `registerBeanDefinitions` |  |
-| `registerBeanDefinitions` | Registers `RedisConfiguration` and, when a compatible Spring Cloud Environment is on the |
-| `setBeanClassLoader` |  |
-
-### Method Details
-
-#### `registerBeanDefinitions`
-
-```java
-public void registerBeanDefinitions(BeanDefinitionRegistry registry)
-```
-
-Registers `RedisConfiguration` and, when a compatible Spring Cloud Environment is on the
-classpath, the `PropagatingRedisConfigurationPropertyChangedEventApplicationListener`.
+| `registerBeanDefinitions` | Registers `RedisConfiguration`. |
 
 ---
 

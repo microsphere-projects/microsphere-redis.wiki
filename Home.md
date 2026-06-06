@@ -116,7 +116,6 @@ Welcome to the **Microsphere Redis** wiki! This documentation is auto-generated 
 
 **`io.microsphere.redis.spring.event`**
 
-- 📦 [PropagatingRedisConfigurationPropertyChangedEventApplicationListener](io-microsphere-redis-spring-event-PropagatingRedisConfigurationPropertyChangedEventApplicationListener) - Class - Since 1.0.0
 - 📦 [RedisCommandEvent](io-microsphere-redis-spring-event-RedisCommandEvent) - Class - Since 1.0.0
 - 📦 [RedisConfigurationPropertyChangedEvent](io-microsphere-redis-spring-event-RedisConfigurationPropertyChangedEvent) - Class - Since 1.0.0
 - 📦 [RedisOperationEvent](io-microsphere-redis-spring-event-RedisOperationEvent) - Class - Since 1.0.0
@@ -166,10 +165,6 @@ Welcome to the **Microsphere Redis** wiki! This documentation is auto-generated 
 
 ### microsphere-redis-spring-boot
 
-**`io.microsphere.redis.spring.boot.autoconfigure`**
-
-- 📦 [RedisAutoConfiguration](io-microsphere-redis-spring-boot-autoconfigure-RedisAutoConfiguration) - Class - Since 1.0.0
-
 **`io.microsphere.redis.spring.boot.autoconfigure.condition`**
 
 - 🏷️ [ConditionalOnRedisAvailable](io-microsphere-redis-spring-boot-autoconfigure-condition-ConditionalOnRedisAvailable) - Annotation - Since 1.0.0
@@ -181,6 +176,20 @@ Welcome to the **Microsphere Redis** wiki! This documentation is auto-generated 
 **`io.microsphere.redis.spring.cloud.autoconfigure`**
 
 - 📦 [RedisCloudAutoConfiguration](io-microsphere-redis-spring-cloud-autoconfigure-RedisCloudAutoConfiguration) - Class - Since 1.0.0
+
+**`io.microsphere.redis.spring.cloud.event`**
+
+- 📦 [PropagatingRedisConfigurationPropertyChangedEventApplicationListener](io-microsphere-redis-spring-cloud-event-PropagatingRedisConfigurationPropertyChangedEventApplicationListener) - Class - Since 1.0.0
+
+### microsphere-redis-spring-test
+
+**`io.microsphere.redis.spring.test`**
+
+- 📦 [AbstractRedisTest](io-microsphere-redis-spring-test-AbstractRedisTest) - Class - Since 1.0.0
+
+**`io.microsphere.redis.spring.test.config`**
+
+- 📦 [RedisConfig](io-microsphere-redis-spring-test-config-RedisConfig) - Class - Since 1.0.0
 
 ## Quick Links
 
