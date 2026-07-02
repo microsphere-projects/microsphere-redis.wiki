@@ -32,7 +32,7 @@ Microsphere Redis is disabled are skipped.
 ### Declaration
 
 ```java
-public class RedisInitializer implements ApplicationContextInitializer<ConfigurableApplicationContext>
+public class RedisInitializer extends ConfigurableApplicationContextInitializer
 ```
 
 **Author:** Mercy
@@ -40,7 +40,7 @@ public class RedisInitializer implements ApplicationContextInitializer<Configura
 ## Version Information
 
 - **Introduced in:** `1.0.0`
-- **Current Project Version:** `0.2.9-SNAPSHOT`
+- **Current Project Version:** `0.2.10-SNAPSHOT`
 
 ## Version Compatibility
 
@@ -86,14 +86,6 @@ Add the following dependency to your `pom.xml`:
 ```java
 import io.microsphere.redis.spring.context.RedisInitializer;
 ```
-
-## API Reference
-
-### Public Methods
-
-| Method | Description |
-|--------|-------------|
-| `initialize` |  |
 
 ---
 

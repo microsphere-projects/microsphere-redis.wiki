@@ -6,19 +6,15 @@
 
 ## Overview
 
-`ConditionalOnRedisAvailable` is a Spring Boot condition annotation that checks
-whether Redis is available for use in the application context.
+A composed condition annotation that checks whether Redis is available for use.
 
 
 
-This annotation combines two conditions:
+This annotation combines `ConditionalOnRedisEnabled` and
+`org.springframework.boot.autoconfigure.condition.ConditionalOnClass` to ensure
+that Redis is explicitly enabled and the required Redis classes are present on the classpath.
 
-  - `ConditionalOnRedisEnabled`: Checks if Redis is explicitly enabled via configuration.
-  - `org.springframework.boot.autoconfigure.condition.ConditionalOnClass`: Checks if the
-      `org.springframework.data.redis.connection.RedisConnection` class is present on the classpath.
-
-
-### Example Usage:
+### Usage Example
 <pre>{@code
 
 ### Declaration
@@ -32,7 +28,7 @@ public @interface ConditionalOnRedisAvailable
 ## Version Information
 
 - **Introduced in:** `1.0.0`
-- **Current Project Version:** `0.2.9-SNAPSHOT`
+- **Current Project Version:** `0.2.10-SNAPSHOT`
 
 ## Version Compatibility
 
@@ -81,6 +77,10 @@ Add the following dependency to your `pom.xml`:
 ```java
 import io.microsphere.redis.spring.boot.autoconfigure.condition.ConditionalOnRedisAvailable;
 ```
+
+## See Also
+
+- `ConditionalOnRedisEnabled`
 
 ---
 

@@ -37,7 +37,7 @@ public class RedisTemplateWrapperBeanPostProcessor implements BeanPostProcessor,
 ## Version Information
 
 - **Introduced in:** `1.0.0`
-- **Current Project Version:** `0.2.9-SNAPSHOT`
+- **Current Project Version:** `0.2.10-SNAPSHOT`
 
 ## Version Compatibility
 

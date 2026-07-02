@@ -33,7 +33,7 @@
 ### Declaration
 
 ```java
-class RedisInterceptorBeanDefinitionRegistrar extends BeanCapableImportCandidate implements ImportBeanDefinitionRegistrar
+class RedisInterceptorBeanDefinitionRegistrar extends AnnotatedBeanCapableImportBeanDefinitionRegistrar<EnableRedisInterceptor>
 ```
 
 **Author:** Mercy
@@ -41,7 +41,7 @@ class RedisInterceptorBeanDefinitionRegistrar extends BeanCapableImportCandidate
 ## Version Information
 
 - **Introduced in:** `1.0.0`
-- **Current Project Version:** `0.2.9-SNAPSHOT`
+- **Current Project Version:** `0.2.10-SNAPSHOT`
 
 ## Version Compatibility
 
@@ -88,27 +88,6 @@ Add the following dependency to your `pom.xml`:
 ```java
 import io.microsphere.redis.spring.annotation.RedisInterceptorBeanDefinitionRegistrar;
 ```
-
-## API Reference
-
-### Public Methods
-
-| Method | Description |
-|--------|-------------|
-| `registerBeanDefinitions` |  |
-| `registerBeanDefinitions` | Registers the interceptor infrastructure beans based on resolved template bean names and the |
-
-### Method Details
-
-#### `registerBeanDefinitions`
-
-```java
-public void registerBeanDefinitions(Set<String> wrappedRedisTemplateBeanNames, boolean exposedCommandEvent,
-                                        BeanSource[] sources, BeanDefinitionRegistry registry)
-```
-
-Registers the interceptor infrastructure beans based on resolved template bean names and the
-command-event exposure flag.
 
 ## See Also
 
