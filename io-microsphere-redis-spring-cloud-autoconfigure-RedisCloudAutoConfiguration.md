@@ -73,14 +73,6 @@ Add the following dependency to your `pom.xml`:
 import io.microsphere.redis.spring.cloud.autoconfigure.RedisCloudAutoConfiguration;
 ```
 
-## API Reference
-
-### Public Methods
-
-| Method | Description |
-|--------|-------------|
-| `redisFeatures` |  |
-
 ## See Also
 
 - `Configuration`
