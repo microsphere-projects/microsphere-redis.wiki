@@ -14,7 +14,7 @@ This annotation combines `ConditionalOnRedisEnabled` and
 `org.springframework.boot.autoconfigure.condition.ConditionalOnClass` to ensure
 that Redis is explicitly enabled and the required Redis classes are present on the classpath.
 
-### Usage Example
+### Example Usage
 <pre>{@code
 
 ### Declaration
