@@ -175,7 +175,7 @@ Welcome to the **Microsphere Redis** wiki! This documentation is auto-generated 
 
 **`io.microsphere.redis.spring.cloud.autoconfigure`**
 
-- 📦 [RedisCloudAutoConfiguration](io-microsphere-redis-spring-cloud-autoconfigure-RedisCloudAutoConfiguration) - Class - Since 1.0.0
+- 📦 [RedisCloudAutoConfiguration](io-microsphere-redis-spring-cloud-autoconfigure-RedisCloudAutoConfiguration) - Class
 
 **`io.microsphere.redis.spring.cloud.event`**
 

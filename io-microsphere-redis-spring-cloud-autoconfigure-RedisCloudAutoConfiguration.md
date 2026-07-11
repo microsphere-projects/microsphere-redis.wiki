@@ -1,21 +1,12 @@
 # RedisCloudAutoConfiguration
 
-**Type:** `Class` | **Module:** `microsphere-redis-spring-cloud` | **Package:** `io.microsphere.redis.spring.cloud.autoconfigure` | **Since:** `1.0.0`
+**Type:** `Class` | **Module:** `microsphere-redis-spring-cloud` | **Package:** `io.microsphere.redis.spring.cloud.autoconfigure`
 
 > **Source:** [`microsphere-redis-spring-cloud/src/main/java/io/microsphere/redis/spring/cloud/autoconfigure/RedisCloudAutoConfiguration.java`](https://github.com/microsphere-projects/microsphere-redis/blob/main/microsphere-redis-spring-cloud/src/main/java/io/microsphere/redis/spring/cloud/autoconfigure/RedisCloudAutoConfiguration.java)
 
 ## Overview
 
-The Auto-`Configuration` for MyBatis Spring Cloud
-
-### Example Usage
-<pre>`// Automatically applied by Spring Cloud when the dependency is on the classpath
-  // and microsphere.mybatis.enabled is true (default).
-  // Exposes MyBatis feature information via Spring Cloud Actuator HasFeatures.
-
-  // application.properties:
-  // microsphere.mybatis.enabled=true
-`</pre>
+`RedisCloudAutoConfiguration` is a class in the `io.microsphere.redis.spring.cloud.autoconfigure` package of the `microsphere-redis-spring-cloud` module.
 
 ### Declaration
 
@@ -23,11 +14,9 @@ The Auto-`Configuration` for MyBatis Spring Cloud
 public class RedisCloudAutoConfiguration
 ```
 
-**Author:** Mercy
-
 ## Version Information
 
-- **Introduced in:** `1.0.0`
+- **Introduced in:** `0.2.11-SNAPSHOT` (current)
 - **Current Project Version:** `0.2.11-SNAPSHOT`
 
 ## Version Compatibility
@@ -39,17 +28,6 @@ This component is tested and compatible with the following Java versions:
 | Java 17 | ✅ Compatible |
 | Java 21 | ✅ Compatible |
 | Java 25 | ✅ Compatible |
-
-## Examples
-
-```java
-// Automatically applied by Spring Cloud when the dependency is on the classpath
-  // and microsphere.mybatis.enabled is true (default).
-  // Exposes MyBatis feature information via Spring Cloud Actuator HasFeatures.
-
-  // application.properties:
-  // microsphere.mybatis.enabled=true
-```
 
 ## Usage
 
@@ -72,11 +50,6 @@ Add the following dependency to your `pom.xml`:
 ```java
 import io.microsphere.redis.spring.cloud.autoconfigure.RedisCloudAutoConfiguration;
 ```
-
-## See Also
-
-- `Configuration`
-- `org.springframework.boot.autoconfigure.data.redis.RedisAutoConfiguration`
 
 ---
 
