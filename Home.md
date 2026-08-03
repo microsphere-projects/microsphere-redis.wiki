@@ -4,7 +4,7 @@ Welcome to the **Microsphere Redis** wiki! This documentation is auto-generated 
 
 ## Project Information
 
-- **Current Version:** `0.2.11-SNAPSHOT`
+- **Current Version:** `0.2.13-SNAPSHOT`
 - **Java Compatibility:** Java 17, Java 21, Java 25
 - **License:** Apache License 2.0
 - **Repository:** [microsphere-projects/microsphere-redis](https://github.com/microsphere-projects/microsphere-redis)

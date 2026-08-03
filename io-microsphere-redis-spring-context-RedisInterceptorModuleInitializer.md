@@ -36,7 +36,7 @@ public class RedisInterceptorModuleInitializer implements RedisModuleInitializer
 ## Version Information
 
 - **Introduced in:** `1.0.0`
-- **Current Project Version:** `0.2.11-SNAPSHOT`
+- **Current Project Version:** `0.2.13-SNAPSHOT`
 
 ## Version Compatibility
 
